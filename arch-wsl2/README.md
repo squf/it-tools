@@ -32,3 +32,37 @@ After installing the font on Windows, set it as the font face in your Windows Te
 
 ```bash
 sudo pacman -S eza bat zoxide starship fastfetch ripgrep fd git
+```
+
+# ble.sh install notes
+
+# Using an AUR helper (recommended)
+
+```bash
+yay -S blesh
+# or
+paru -S blesh
+```
+
+# Manual alternative
+
+```bash
+git clone --recursive https://github.com/akinomyoga/ble.sh.git ~/.local/src/ble.sh
+cd ~/.local/src/ble.sh
+make install PREFIX=~/.local
+```
+
+---
+
+## Quick install this config
+
+# Backup existing bashrc
+```bash
+cp ~/.bashrc ~/.bashrc.backup 2>/dev/null || true
+```
+
+# Download only the .bashrc
+
+```bash
+curl -o ~/.bashrc https://raw.githubusercontent.com/squf/it-tools/main/arch-wsl2/.bashrc
+```
